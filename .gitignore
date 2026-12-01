@@ -1,0 +1,55 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+config/.env
+config/.env.*
+!config/.env.example
+
+# Runtime data and logs
+data/
+logs/
+reports/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Wallets and keys
+wallets/
+keys/
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*wallet*.json
+id_rsa
+id_rsa.pub
+
+# Python / tools
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+dist/
+build/
+*.egg-info/
+
+# Backups and local artifacts
+*.backup
+BACKUP_*
+RESTORE_POINT_*
+BACKUP_*/
+RESTORE_POINT_*/
+
+# Optional local DPI helper (not shipped; install ByeDPI yourself)
+bin/*.exe
+bin/ciadpi

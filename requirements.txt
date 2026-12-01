@@ -1,0 +1,14 @@
+polymarket-client==0.1.0b7
+requests[socks]>=2.31.0
+PySocks>=1.7.1
+python-dotenv>=1.0.0
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+plotly>=5.18.0
+pandas>=2.0.0
+numpy>=1.24.0
+colorama>=0.4.6
+websockets>=12.0
+psutil>=5.9.0
+python-socks[asyncio]>=2.4
+httpx[socks]>=0.27
